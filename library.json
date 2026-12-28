@@ -1,0 +1,416 @@
+{
+ "version": 29974247,
+ "languages": [
+  {
+   "id": "kg",
+   "name": "Kikongo"
+  }
+ ],
+ "categories": [
+  {
+   "id": "messe-ordinaire",
+   "name": "Messe ordinaire",
+   "subcategories": [
+    {
+     "id": "messe-ordinaire/chant-d-entree",
+     "name": "Chant d'entrée"
+    },
+    {
+     "id": "messe-ordinaire/preparation-penitentielle",
+     "name": "Préparation pénitentielle"
+    },
+    {
+     "id": "messe-ordinaire/kyrie",
+     "name": "Kyrie"
+    },
+    {
+     "id": "messe-ordinaire/gloria",
+     "name": "Gloria"
+    },
+    {
+     "id": "messe-ordinaire/liturgie-de-la-parole",
+     "name": "Liturgie de la Parole"
+    },
+    {
+     "id": "messe-ordinaire/psaume-responsorial",
+     "name": "Psaume responsorial"
+    },
+    {
+     "id": "messe-ordinaire/alleluia",
+     "name": "Alléluia"
+    },
+    {
+     "id": "messe-ordinaire/profession-de-foi",
+     "name": "Profession de foi"
+    },
+    {
+     "id": "messe-ordinaire/priere-universelle",
+     "name": "Prière universelle"
+    },
+    {
+     "id": "messe-ordinaire/offertoire",
+     "name": "Offertoire"
+    },
+    {
+     "id": "messe-ordinaire/liturgie-eucharistique",
+     "name": "Liturgie eucharistique"
+    },
+    {
+     "id": "messe-ordinaire/sanctus",
+     "name": "Sanctus"
+    },
+    {
+     "id": "messe-ordinaire/anamnese",
+     "name": "Anamnèse"
+    },
+    {
+     "id": "messe-ordinaire/agnus-dei",
+     "name": "Agnus Dei"
+    },
+    {
+     "id": "messe-ordinaire/communion",
+     "name": "Communion"
+    },
+    {
+     "id": "messe-ordinaire/action-de-grace",
+     "name": "Action de grâce"
+    },
+    {
+     "id": "messe-ordinaire/chant-de-sortie",
+     "name": "Chant de sortie"
+    }
+   ]
+  },
+  {
+   "id": "messes-speciales",
+   "name": "Messes spéciales",
+   "subcategories": [
+    {
+     "id": "messes-speciales/mariage",
+     "name": "Mariage"
+    },
+    {
+     "id": "messes-speciales/bapteme",
+     "name": "Baptême"
+    },
+    {
+     "id": "messes-speciales/premiere-communion",
+     "name": "Première communion"
+    },
+    {
+     "id": "messes-speciales/confirmation",
+     "name": "Confirmation"
+    },
+    {
+     "id": "messes-speciales/ordinations-sacerdotales",
+     "name": "Ordinations sacerdotales"
+    },
+    {
+     "id": "messes-speciales/voeux-religieux",
+     "name": "Vœux religieux"
+    },
+    {
+     "id": "messes-speciales/sacrements",
+     "name": "Sacrements"
+    },
+    {
+     "id": "messes-speciales/messe-des-defunts",
+     "name": "Messe des défunts"
+    },
+    {
+     "id": "messes-speciales/messe-d-action-de-grace",
+     "name": "Messe d'action de grâce"
+    },
+    {
+     "id": "messes-speciales/celebrations-particulieres",
+     "name": "Célébrations particulières"
+    },
+    {
+     "id": "messes-speciales/autres-ceremonies-religieuses",
+     "name": "Autres cérémonies religieuses"
+    }
+   ]
+  },
+  {
+   "id": "temps-liturgique",
+   "name": "Temps liturgique",
+   "subcategories": [
+    {
+     "id": "temps-liturgique/temps-ordinaire",
+     "name": "Temps ordinaire"
+    },
+    {
+     "id": "temps-liturgique/avent",
+     "name": "Avent"
+    },
+    {
+     "id": "temps-liturgique/noel",
+     "name": "Noël"
+    },
+    {
+     "id": "temps-liturgique/careme",
+     "name": "Carême"
+    },
+    {
+     "id": "temps-liturgique/semaine-sainte",
+     "name": "Semaine sainte"
+    },
+    {
+     "id": "temps-liturgique/temps-pascal",
+     "name": "Temps pascal"
+    },
+    {
+     "id": "temps-liturgique/pentecote",
+     "name": "Pentecôte"
+    }
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "id": "demo-1",
+   "title": "Chant de démonstration",
+   "author": "Équipe Idiofa-Chante",
+   "language": "kg",
+   "subcategory": "messe-ordinaire/chant-d-entree",
+   "audio": "assets/audio/demo.mp3",
+   "durationMs": 24000,
+   "addedAt": "2026-12-26",
+   "info": "Son de test, à supprimer avant la publication.",
+   "lines": [
+    {
+     "text": "Phrase de démonstration 1",
+     "startMs": 0
+    },
+    {
+     "text": "Phrase de démonstration 2",
+     "startMs": 3000
+    },
+    {
+     "text": "Phrase de démonstration 3",
+     "startMs": 6000
+    },
+    {
+     "text": "Phrase de démonstration 4",
+     "startMs": 9000
+    },
+    {
+     "text": "Phrase de démonstration 5",
+     "startMs": 12000
+    },
+    {
+     "text": "Phrase de démonstration 6",
+     "startMs": 15000
+    },
+    {
+     "text": "Phrase de démonstration 7",
+     "startMs": 18000
+    },
+    {
+     "text": "Phrase de démonstration 8",
+     "startMs": 21000
+    }
+   ]
+  },
+  {
+   "id": "local-1798320570144",
+   "title": "Gulusa beto",
+   "author": "A. Alain Lane't",
+   "language": "kg",
+   "subcategory": "messe-ordinaire/chant-d-entree",
+   "audio": "assets/audio/local-1798320570144-6204436.mp3",
+   "durationMs": 387505,
+   "addedAt": "2026-12-26",
+   "info": "",
+   "lines": [
+    {
+     "text": "R/ Gulusa beto Mfumu,",
+     "startMs": null
+    },
+    {
+     "text": "vukisa beto na Dibundu mosi.",
+     "startMs": null
+    },
+    {
+     "text": "1. Nitu kele mosi, lukwikilu mosi,",
+     "startMs": null
+    },
+    {
+     "text": "kivuvu mosi.",
+     "startMs": null
+    },
+    {
+     "text": "2. Mfumu kele mosi, lukwikilu mosi,",
+     "startMs": null
+    },
+    {
+     "text": "mbotika mosi.",
+     "startMs": null
+    },
+    {
+     "text": "3. Nitu kele mosi, Mpeve kele mosi,",
+     "startMs": null
+    },
+    {
+     "text": "kivuvu mosi.",
+     "startMs": null
+    },
+    {
+     "text": "4. Nzembi kele mosi, ke Tata na beto",
+     "startMs": null
+    },
+    {
+     "text": "ya ke na zulu",
+     "startMs": null
+    },
+    {
+     "text": "5. Yandi ke na beto, na ntima na beto",
+     "startMs": null
+    },
+    {
+     "text": "ti konso ndambu.",
+     "startMs": null
+    },
+    {
+     "text": "6. Ngeye Nzambi Tata, o vukisa beto",
+     "startMs": null
+    },
+    {
+     "text": "na Mfumu Yezu.",
+     "startMs": null
+    }
+   ]
+  },
+  {
+   "id": "local-1798398139917",
+   "title": "Balula ntima",
+   "author": "Ngang",
+   "language": "kg",
+   "subcategory": "messe-ordinaire/chant-d-entree",
+   "audio": "assets/audio/local-1798398139917-2572776.mp3",
+   "durationMs": 428760,
+   "addedAt": "2026-12-27",
+   "info": "",
+   "lines": [
+    {
+     "text": "236. Balula ntima (Mc 1,15)",
+     "startMs": null
+    },
+    {
+     "text": "R/ Balula ntima ye kwikila",
+     "startMs": null
+    },
+    {
+     "text": "na Nsangu ya mbote. (bis)",
+     "startMs": null
+    },
+    {
+     "text": "1. Ntangu me lunga, ntangu ya Kristu",
+     "startMs": null
+    },
+    {
+     "text": "me kuma",
+     "startMs": null
+    },
+    {
+     "text": "ntangu me lunga, Mfumu",
+     "startMs": null
+    },
+    {
+     "text": "Balula ntima.",
+     "startMs": null
+    },
+    {
+     "text": "2. Ntangu me Iunga, bika kukinga,",
+     "startMs": null
+    },
+    {
+     "text": "ntangu me lunga, bika kutala.",
+     "startMs": null
+    },
+    {
+     "text": "3. Ntangu me lunga, nikisa ntima",
+     "startMs": null
+    },
+    {
+     "text": "ntangu me lunga, balula ntima.",
+     "startMs": null
+    },
+    {
+     "text": "4. Ntangu me lunga, kwisa, nge",
+     "startMs": null
+    },
+    {
+     "text": "Nsangu ya mbote. Nsangu ya Nzambi.",
+     "startMs": null
+    },
+    {
+     "text": "5. Ntangu me lunga, kwisa, nge",
+     "startMs": null
+    },
+    {
+     "text": "ngemba.",
+     "startMs": null
+    },
+    {
+     "text": "Nsangu ya kiese, Nsangu",
+     "startMs": null
+    },
+    {
+     "text": "me lunga, ntangu ya Nzambi,",
+     "startMs": null
+    },
+    {
+     "text": "kwenda kumwanga na Yandi,",
+     "startMs": null
+    },
+    {
+     "text": "6. Ntangu me",
+     "startMs": null
+    },
+    {
+     "text": "Nsangu",
+     "startMs": null
+    }
+   ]
+  },
+  {
+   "id": "local-1798449497250",
+   "title": "E mfumu-e yamba makabu",
+   "author": "Inconnu",
+   "language": "kg",
+   "subcategory": "messe-ordinaire/chant-d-entree",
+   "audio": "assets/audio/local-1798449497250-2027452.mp3",
+   "durationMs": 126684,
+   "addedAt": "2026-12-28",
+   "info": "",
+   "lines": [
+    {
+     "text": "103. E Mfumu-e, yamba makabu.",
+     "startMs": null
+    },
+    {
+     "text": "E e e Mfumu-e, yamba makabu (bis)",
+     "startMs": null
+    },
+    {
+     "text": "Yamba makabu ya kimenga na beto (bis)",
+     "startMs": null
+    },
+    {
+     "text": "Tala maboko na mono, yo kele mpamba ! (bis)",
+     "startMs": null
+    },
+    {
+     "text": "Nki kima mono ta lenda pesa na ngeye ? (bis)",
+     "startMs": null
+    },
+    {
+     "text": "E Mfumu-e e, e Mfumu-e e. (bis)",
+     "startMs": null
+    }
+   ]
+  }
+ ],
+ "removed": []
+}
