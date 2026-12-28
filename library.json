@@ -1,5 +1,5 @@
 {
- "version": 29974247,
+ "version": 29974277,
  "languages": [
   {
    "id": "kg",
@@ -410,7 +410,26 @@
      "startMs": null
     }
    ]
+  },
+  {
+   "id": "local-1798456622197",
+   "title": "Serge",
+   "author": "Serge",
+   "language": "kg",
+   "subcategory": "messe-ordinaire/chant-d-entree",
+   "audio": "assets/audio/local-1798456622197-726727.mp3",
+   "durationMs": 181682,
+   "addedAt": "2026-12-28",
+   "info": "",
+   "lines": [
+    {
+     "text": "Mono muntu",
+     "startMs": null
+    }
+   ]
   }
  ],
- "removed": []
+ "removed": [
+  "local-1798456383058"
+ ]
 }
