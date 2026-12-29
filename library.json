@@ -1,5 +1,5 @@
 {
-  "version": 29975751,
+  "version": 29975834,
   "languages": [
     {
       "id": "kg",
@@ -168,6 +168,115 @@
   ],
   "songs": [
     {
+      "id": "local-1798549542286587",
+      "title": "Luzingu na beto",
+      "author": "Lufwael Aletaya",
+      "language": "kg",
+      "subcategory": "messe-ordinaire/communion",
+      "audio": "assets/audio/1798549455102867.mp3",
+      "durationMs": 399098,
+      "addedAt": "2026-12-29",
+      "info": "",
+      "lines": [
+        {
+          "text": "289. Luzingu na beto",
+          "startMs": null
+        },
+        {
+          "text": "R/ Luzingu na beto, beto, beto",
+          "startMs": null
+        },
+        {
+          "text": "kaka na nge nti, nti, kaka na nge nti !",
+          "startMs": null
+        },
+        {
+          "text": "1. Nge nti me yantika yonso",
+          "startMs": null
+        },
+        {
+          "text": "nge nti nge ke simba mfinda",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke simba nseke.",
+          "startMs": null
+        },
+        {
+          "text": "2. Nge nti, nge ke bumba muntu",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke disa yandi",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke sansa yandi.",
+          "startMs": null
+        },
+        {
+          "text": "3. Nge nti, nge ke simba banzo",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke simba bwala",
+          "startMs": null
+        },
+        {
+          "text": "nge nti ke tinisa ntangu.",
+          "startMs": null
+        },
+        {
+          "text": "4. Nge nti, nge ke pesa kiese",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke pesa ngemba",
+          "startMs": null
+        },
+        {
+          "text": "nge nti ke vukisa bantu.",
+          "startMs": null
+        },
+        {
+          "text": "5. Nge nti, nge ke nzo ya nunu",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke nzo ya mbuta",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke nzo ya leke.",
+          "startMs": null
+        },
+        {
+          "text": "6. Nge nti, nge ke nzo ya tata",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke nzo ya mama",
+          "startMs": null
+        },
+        {
+          "text": "nge nti, nge ke nzo ya mwana.",
+          "startMs": null
+        },
+        {
+          "text": "7. Nge nti, nge ke nzo ya nsuka",
+          "startMs": null
+        },
+        {
+          "text": "ya nsuka, nzo ya konso muntu",
+          "startMs": null
+        },
+        {
+          "text": "ya muntu ya konso ndambu.",
+          "startMs": null
+        }
+      ]
+    },
+    {
       "id": "local-1798544950626623",
       "title": "Mpeve santu kwisa",
       "author": "Yakime Tangang",
@@ -235,7 +344,7 @@
           "startMs": null
         },
         {
-          "text": "kwisa zinga na ntimaA alules bllA",
+          "text": "kwisa zinga na ntima",
           "startMs": null
         },
         {
@@ -243,7 +352,7 @@
           "startMs": null
         },
         {
-          "text": "5. Kwisa siamisa bawuovooh ociwh",
+          "text": "5. Kwisa siamisa bawu",
           "startMs": null
         },
         {
@@ -267,7 +376,7 @@
           "startMs": null
         },
         {
-          "text": "7. Na bantu ke kwikilabeoah",
+          "text": "7. Na bantu ke kwikila",
           "startMs": null
         },
         {
