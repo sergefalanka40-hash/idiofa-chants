@@ -1,5 +1,5 @@
 {
-  "version": 29975413,
+  "version": 29975749,
   "languages": [
     {
       "id": "kg",
@@ -166,8 +166,177 @@
       ]
     }
   ],
-  "songs": [],
-  "removed": [
-    "demo-1"
-  ]
+  "songs": [
+    {
+      "id": "demo-1",
+      "title": "Chant de démonstration",
+      "author": "Équipe Idiofa-Chante",
+      "language": "kg",
+      "subcategory": "messe-ordinaire/chant-d-entree",
+      "audio": "assets/audio/demo.mp3",
+      "durationMs": 24000,
+      "addedAt": "2026-12-26",
+      "info": "Son de test, à supprimer avant la publication.",
+      "lines": [
+        {
+          "text": "Phrase de démonstration 1",
+          "startMs": 0
+        },
+        {
+          "text": "Phrase de démonstration 2",
+          "startMs": 3000
+        },
+        {
+          "text": "Phrase de démonstration 3",
+          "startMs": 6000
+        },
+        {
+          "text": "Phrase de démonstration 4",
+          "startMs": 9000
+        },
+        {
+          "text": "Phrase de démonstration 5",
+          "startMs": 12000
+        },
+        {
+          "text": "Phrase de démonstration 6",
+          "startMs": 15000
+        },
+        {
+          "text": "Phrase de démonstration 7",
+          "startMs": 18000
+        },
+        {
+          "text": "Phrase de démonstration 8",
+          "startMs": 21000
+        }
+      ]
+    },
+    {
+      "id": "local-1798544950626623",
+      "title": "Mpeve santu kwisa",
+      "author": "Yakime Tangang",
+      "language": "kg",
+      "subcategory": "messe-ordinaire/priere-universelle",
+      "audio": "assets/audio/1798544942022629.mp3",
+      "durationMs": 350302,
+      "addedAt": "2026-12-29",
+      "info": "",
+      "lines": [
+        {
+          "text": "325. Mpeve-Santu kwisa",
+          "startMs": null
+        },
+        {
+          "text": "R/e Mpeve-Santu kwisa, kwisa, kwisa",
+          "startMs": null
+        },
+        {
+          "text": "ntima na beto, kwisa, fidisa beto",
+          "startMs": null
+        },
+        {
+          "text": "nsemo na nge ya me katuka na zulu.",
+          "startMs": null
+        },
+        {
+          "text": "1. Tata ya bansukami               *kwisa",
+          "startMs": null
+        },
+        {
+          "text": "kwisa pesa makabu                 *kwisa",
+          "startMs": null
+        },
+        {
+          "text": "nge ke nsemo ya ntima kwisa na beto R/",
+          "startMs": null
+        },
+        {
+          "text": "2. Nge ke lembika mpasi",
+          "startMs": null
+        },
+        {
+          "text": "nge ke zinga na ntima",
+          "startMs": null
+        },
+        {
+          "text": "nge ke santisa moyo.",
+          "startMs": null
+        },
+        {
+          "text": "3. Nge ya ke pesa ngemba",
+          "startMs": null
+        },
+        {
+          "text": "nge ya ke pesa kiese",
+          "startMs": null
+        },
+        {
+          "text": "nge ya ke pesa ngolo.",
+          "startMs": null
+        },
+        {
+          "text": "4. O nge ya kele nsemo",
+          "startMs": null
+        },
+        {
+          "text": "kwisa zinga na ntimaA alules bllA",
+          "startMs": null
+        },
+        {
+          "text": "simba bakristu yonso.",
+          "startMs": null
+        },
+        {
+          "text": "5. Kwisa siamisa bawuovooh ociwh",
+          "startMs": null
+        },
+        {
+          "text": "kwisa sukula bawu",
+          "startMs": null
+        },
+        {
+          "text": "kwisa belula bawu.",
+          "startMs": null
+        },
+        {
+          "text": "6. Kwisa zingisa bawu",
+          "startMs": null
+        },
+        {
+          "text": "kwisa pelisa tiya",
+          "startMs": null
+        },
+        {
+          "text": "kwisa songisa bifu.",
+          "startMs": null
+        },
+        {
+          "text": "7. Na bantu ke kwikilabeoah",
+          "startMs": null
+        },
+        {
+          "text": "pesa makabu na nge",
+          "startMs": null
+        },
+        {
+          "text": "kwisa zingisa bawu.",
+          "startMs": null
+        },
+        {
+          "text": "8. Kwisa pesa mpi nsendo",
+          "startMs": null
+        },
+        {
+          "text": "kwisa pesa mpi dienga",
+          "startMs": null
+        },
+        {
+          "text": "kwisa pesa mpi zulu.",
+          "startMs": null
+        }
+      ]
+    }
+  ],
+  "removed": []
 }
