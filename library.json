@@ -1,5 +1,5 @@
 {
-  "version": 29975749,
+  "version": 29975750,
   "languages": [
     {
       "id": "kg",
@@ -168,51 +168,6 @@
   ],
   "songs": [
     {
-      "id": "demo-1",
-      "title": "Chant de démonstration",
-      "author": "Équipe Idiofa-Chante",
-      "language": "kg",
-      "subcategory": "messe-ordinaire/chant-d-entree",
-      "audio": "assets/audio/demo.mp3",
-      "durationMs": 24000,
-      "addedAt": "2026-12-26",
-      "info": "Son de test, à supprimer avant la publication.",
-      "lines": [
-        {
-          "text": "Phrase de démonstration 1",
-          "startMs": 0
-        },
-        {
-          "text": "Phrase de démonstration 2",
-          "startMs": 3000
-        },
-        {
-          "text": "Phrase de démonstration 3",
-          "startMs": 6000
-        },
-        {
-          "text": "Phrase de démonstration 4",
-          "startMs": 9000
-        },
-        {
-          "text": "Phrase de démonstration 5",
-          "startMs": 12000
-        },
-        {
-          "text": "Phrase de démonstration 6",
-          "startMs": 15000
-        },
-        {
-          "text": "Phrase de démonstration 7",
-          "startMs": 18000
-        },
-        {
-          "text": "Phrase de démonstration 8",
-          "startMs": 21000
-        }
-      ]
-    },
-    {
       "id": "local-1798544950626623",
       "title": "Mpeve santu kwisa",
       "author": "Yakime Tangang",
@@ -338,5 +293,7 @@
       ]
     }
   ],
-  "removed": []
+  "removed": [
+    "demo-1"
+  ]
 }
