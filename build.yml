@@ -1,0 +1,82 @@
+name: APK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ranger les fichiers déposés à la racine
+        run: |
+          shopt -s nullglob
+          ranger() {
+            dest="$1"; base="${2%.*}"; ext="${2##*.}"
+            for f in "$base.$ext" "$base ("*")".$ext; do
+              [ -f "$f" ] || continue
+              mkdir -p "$dest"
+              mv -f "$f" "$dest/$2"
+              echo "$f -> $dest/$2"
+            done
+          }
+          ranger lib main.dart
+          ranger lib models.dart
+          ranger lib db.dart
+          ranger lib player.dart
+          ranger lib export.dart
+          ranger lib/screens home.dart
+          ranger lib/screens player_screen.dart
+          ranger lib/screens song_form.dart
+          ranger lib/screens sync_screen.dart
+          ranger lib/screens admin.dart
+          ranger tools patch_android.py
+          # Fichiers tombés dans le mauvais dossier : la copie mal placée est la plus récente
+          for f in home.dart player_screen.dart song_form.dart sync_screen.dart admin.dart; do
+            if [ -f "lib/$f" ]; then mkdir -p lib/screens; mv -f "lib/$f" "lib/screens/$f"; fi
+          done
+          for f in main.dart models.dart db.dart player.dart export.dart; do
+            if [ -f "lib/screens/$f" ]; then mv -f "lib/screens/$f" "lib/$f"; fi
+          done
+          git add -A
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Rangement automatique des fichiers"
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '3.35.7', channel: stable }
+      - name: Vérifier la bibliothèque
+        run: python3 tools/check_library.py
+      - name: Créer le dossier Android
+        run: flutter create --platforms=android --org cd.idiofa --project-name idiofa_chante .
+      - name: Préparer la clé de signature
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > android/app/release.jks
+            printf 'storeFile=release.jks\nstorePassword=%s\nkeyPassword=%s\nkeyAlias=idiofa\n' \
+              "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > android/key.properties
+          else
+            echo "::warning::APK de test (clé temporaire). Ne pas distribuer."
+          fi
+      - run: python3 tools/patch_android.py
+      - run: rm -f test/widget_test.dart
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - run: flutter test
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: idiofa-chante-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
