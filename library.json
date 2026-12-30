@@ -1,5 +1,5 @@
 {
-  "version": 29976669,
+  "version": 29976680,
   "languages": [
     {
       "id": "kg",
@@ -474,6 +474,99 @@
         },
         {
           "text": "kwisa pesa mpi zulu.",
+          "startMs": null
+        }
+      ]
+    },
+    {
+      "id": "local-1798600857867451",
+      "title": "Ntoto nikana",
+      "author": "Kembomene",
+      "language": "kg",
+      "subcategory": "messe-ordinaire/chant-d-entree",
+      "audio": "assets/audio/1798600746417890.mp3",
+      "durationMs": 335466,
+      "addedAt": "2026-12-30",
+      "info": "",
+      "lines": [
+        {
+          "text": "49. Ntoto nikana",
+          "startMs": null
+        },
+        {
+          "text": "B/ Ntoto nikana bula maboko",
+          "startMs": null
+        },
+        {
+          "text": "nikana na kiese (bis)",
+          "startMs": null
+        },
+        {
+          "text": "1. Mfumu mene sala",
+          "startMs": null
+        },
+        {
+          "text": "mambu ya nene na ntoto",
+          "startMs": null
+        },
+        {
+          "text": "2. Yandi Mfumu Nzambi",
+          "startMs": null
+        },
+        {
+          "text": "ke na ntima ya mbote",
+          "startMs": null
+        },
+        {
+          "text": "3. Yandi kele tonda",
+          "startMs": null
+        },
+        {
+          "text": "beto yonso nki kiese",
+          "startMs": null
+        },
+        {
+          "text": "4. Banzio kele yimba.,",
+          "startMs": null
+        },
+        {
+          "text": "kele boka na kiese",
+          "startMs": null
+        },
+        {
+          "text": "5. Bantu kele yimba,",
+          "startMs": null
+        },
+        {
+          "text": "kele boka na kiese",
+          "startMs": null
+        },
+        {
+          "text": "6. Beto yangalala,",
+          "startMs": null
+        },
+        {
+          "text": "beto kina bampangi",
+          "startMs": null
+        },
+        {
+          "text": "7. Beto bula ngoma,",
+          "startMs": null
+        },
+        {
+          "text": "bula mpungi bampangi",
+          "startMs": null
+        },
+        {
+          "text": "8. Beto yonso kwisa,",
+          "startMs": null
+        },
+        {
+          "text": "beto yimba na kiese",
+          "startMs": null
+        },
+        {
+          "text": "N.B. * = Nikana na kiese (bis)",
           "startMs": null
         }
       ]
