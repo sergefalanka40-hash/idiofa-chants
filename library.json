@@ -1,5 +1,5 @@
 {
-  "version": 29976680,
+  "version": 29976726,
   "languages": [
     {
       "id": "kg",
@@ -567,6 +567,127 @@
         },
         {
           "text": "N.B. * = Nikana na kiese (bis)",
+          "startMs": null
+        }
+      ]
+    },
+    {
+      "id": "local-1798603602018234",
+      "title": "Yerusalem ya zulu",
+      "author": "Kangamoterma Bony",
+      "language": "kg",
+      "subcategory": "messe-ordinaire/communion",
+      "audio": "assets/audio/1798603536344693.mp3",
+      "durationMs": 237640,
+      "addedAt": "2026-12-30",
+      "info": "",
+      "lines": [
+        {
+          "text": "232. Yeruzalem ya zulu",
+          "startMs": null
+        },
+        {
+          "text": "R/ Yeruzalem ya zulu ! Yeruzalem ya zulu :",
+          "startMs": null
+        },
+        {
+          "text": "bwala' bantu, bwala' bantu,",
+          "startMs": null
+        },
+        {
+          "text": "bantu ya ntima ya mbote. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "1. Bwala ya bantu ya mbote,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bana ya Nzambi",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, lutondo mpila ve ! (bis)",
+          "startMs": null
+        },
+        {
+          "text": "2. Bwala ya bantu ya ngemba,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bankwa-mawete (bis)",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, bimbeni kele ve. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "3. Bwala ya bantu ya kiese,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bantu ya ngolo",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, bimpala kele ve. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "4. Bwala ya bankwa-luzitu,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bankwa-bulemfu",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, lulendo kele ve. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "5. Bwala ya bankwa-masonga,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bantu ya pima",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, luvunu kele ve. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "6. Bwala ya bankwa-masonga,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bantu ya pima",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, muyibi kele ve. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "7. Bwala ya bankwa-masonga,",
+          "startMs": null
+        },
+        {
+          "text": "bwala ya bantu ya pima",
+          "startMs": null
+        },
+        {
+          "text": "kuna na kati, kuswana kele ve. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "8. O LUTONDO !o MASONGA!",
+          "startMs": null
+        },
+        {
+          "text": "O KIESE NA BWALA YINA! (bis)",
           "startMs": null
         }
       ]
