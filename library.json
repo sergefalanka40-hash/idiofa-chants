@@ -1,5 +1,5 @@
 {
-  "version": 29975834,
+  "version": 29976669,
   "languages": [
     {
       "id": "kg",
@@ -167,6 +167,83 @@
     }
   ],
   "songs": [
+    {
+      "id": "local-1798600170075359",
+      "title": "Balula ntima",
+      "author": "Yakime Tangang",
+      "language": "kg",
+      "subcategory": "temps-liturgique/avent",
+      "audio": "assets/audio/1798600082867920.mp3",
+      "durationMs": 428760,
+      "addedAt": "2026-12-30",
+      "info": "",
+      "lines": [
+        {
+          "text": "236. Balula ntina (Mc 1,15)",
+          "startMs": null
+        },
+        {
+          "text": "B/ Balula ntima ye kwikila",
+          "startMs": null
+        },
+        {
+          "text": "na Nsangu ya mbote. (bis)",
+          "startMs": null
+        },
+        {
+          "text": "1. Ntangu me lunga, ntangu ya Kristu",
+          "startMs": null
+        },
+        {
+          "text": "ntangu me lunga, Mfumu me kuma",
+          "startMs": null
+        },
+        {
+          "text": "* Balula ntima.",
+          "startMs": null
+        },
+        {
+          "text": "2. Ntangu me lunga, bika kukinga,",
+          "startMs": null
+        },
+        {
+          "text": "ntangu me lunga, bika kutala.",
+          "startMs": null
+        },
+        {
+          "text": "3. Ntangu me lunga, nikisa ntima",
+          "startMs": null
+        },
+        {
+          "text": "ntangu me lunga, balula ntima. *",
+          "startMs": null
+        },
+        {
+          "text": "4. Ntangu me lunga, kwisa, nge kuwa",
+          "startMs": null
+        },
+        {
+          "text": "Nsangu ya mbote. Nsangu ya Nzambi.",
+          "startMs": null
+        },
+        {
+          "text": "5. Ntangu me lunga, kwisa, nge simba",
+          "startMs": null
+        },
+        {
+          "text": "Nsangu ya kiese, Nsangu ya ngemba.",
+          "startMs": null
+        },
+        {
+          "text": "6. Ntangu me lunga, ntangu ya Nzambi.",
+          "startMs": null
+        },
+        {
+          "text": "kwenda kumwanga Nsangu na Yandi.",
+          "startMs": null
+        }
+      ]
+    },
     {
       "id": "local-1798549542286587",
       "title": "Luzingu na beto",
