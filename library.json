@@ -1,5 +1,5 @@
 {
-  "version": 29980320,
+  "version": 29980324,
   "languages": [
     {
       "id": "kg",
@@ -694,6 +694,13 @@
     }
   ],
   "news": [
+    {
+      "id": "news-1798819366011",
+      "text": "Diocèse d'Idiofa, paroisse Saint KIZITO, Dimanche de rameaux.",
+      "image": "news-1798819366011.jpg",
+      "audio": null,
+      "video": ""
+    },
     {
       "id": "news-1798799007250",
       "text": "Diocèse d'Idiofa, paroisse Saint KIZITO, Voeux perpétuels des sœurs : Emerance et Bénédicte\n🎉🎉🎉🎉🎉🎉🎉🎂🎂🎂🎂🎂",
