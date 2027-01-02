@@ -1,9 +1,13 @@
 {
-  "version": 29980329,
+  "version": 29981235,
   "languages": [
     {
       "id": "kg",
       "name": "Kikongo"
+    },
+    {
+      "id": "local-1798874127505001",
+      "name": "Lingala"
     }
   ],
   "categories": [
